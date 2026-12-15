@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'core/theme/app_theme.dart';
-import 'features/auth/presentation/screens/welcome_screen.dart';
+import 'routes/app_routes.dart';
 
 void main() {
   runApp(const HuellitasApp());
@@ -12,11 +12,11 @@ class HuellitasApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
       title: 'Huellitas',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
-      home: const WelcomeScreen(),
+      routerConfig: AppRoutes.router,
     );
   }
 }

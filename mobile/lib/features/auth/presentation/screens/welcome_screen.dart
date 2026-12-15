@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../../../core/theme/app_colors.dart';
 
@@ -73,7 +74,7 @@ class WelcomeScreen extends StatelessWidget {
 
                   FilledButton(
                     onPressed: () {
-                      // TODO: Navegar al registro.
+                      context.push('/select-role');
                     },
                     child: const Text('Crear cuenta'),
                   ),
@@ -82,7 +83,7 @@ class WelcomeScreen extends StatelessWidget {
 
                   OutlinedButton(
                     onPressed: () {
-                      // TODO: Navegar al inicio de sesión.
+                      context.push('/login');
                     },
                     child: const Text('Iniciar sesión'),
                   ),
